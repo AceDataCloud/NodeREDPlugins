@@ -1,6 +1,6 @@
 {
   "name": "@acedatacloud/node-red-qwen-image",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Generate or edit Qwen Image images and retrieve their original tasks in Node-RED.",
   "license": "MIT",
   "author": "Ace Data Cloud",
