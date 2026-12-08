@@ -1,0 +1,190 @@
+[
+  {
+    "id": "grok-video-example-flow",
+    "type": "tab",
+    "label": "Generate and check a Grok video",
+    "disabled": false,
+    "info": ""
+  },
+  {
+    "id": "grok-video-example-account",
+    "type": "acedatacloud-grok-video-account",
+    "name": "Grok Video"
+  },
+  {
+    "id": "grok-video-example-idea",
+    "type": "inject",
+    "z": "grok-video-example-flow",
+    "name": "Video idea",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "{\"model\":\"grok-imagine-video-1.5-fast\",\"prompt\":\"A kite drifts above a quiet beach at sunrise.\",\"duration\":6}",
+    "payloadType": "json",
+    "x": 145,
+    "y": 100,
+    "wires": [
+      [
+        "grok-video-example-submit"
+      ]
+    ]
+  },
+  {
+    "id": "grok-video-example-submit",
+    "type": "acedatacloud-grok-video-generate",
+    "z": "grok-video-example-flow",
+    "name": "",
+    "account": "grok-video-example-account",
+    "x": 350,
+    "y": 100,
+    "wires": [
+      [
+        "grok-video-example-id",
+        "grok-video-example-delay"
+      ]
+    ]
+  },
+  {
+    "id": "grok-video-example-id",
+    "type": "debug",
+    "z": "grok-video-example-flow",
+    "name": "Original task ID",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 575,
+    "y": 60,
+    "wires": []
+  },
+  {
+    "id": "grok-video-example-delay",
+    "type": "delay",
+    "z": "grok-video-example-flow",
+    "name": "Wait 60 seconds",
+    "pauseType": "delay",
+    "timeout": "60",
+    "timeoutUnits": "seconds",
+    "x": 570,
+    "y": 125,
+    "wires": [
+      [
+        "grok-video-example-task"
+      ]
+    ]
+  },
+  {
+    "id": "grok-video-example-existing",
+    "type": "inject",
+    "z": "grok-video-example-flow",
+    "name": "Existing task ID",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "",
+    "payloadType": "str",
+    "x": 145,
+    "y": 225,
+    "wires": [
+      [
+        "grok-video-example-task"
+      ]
+    ]
+  },
+  {
+    "id": "grok-video-example-task",
+    "type": "acedatacloud-grok-video-task",
+    "z": "grok-video-example-flow",
+    "name": "",
+    "account": "grok-video-example-account",
+    "x": 790,
+    "y": 145,
+    "wires": [
+      [
+        "grok-video-example-video"
+      ],
+      [
+        "grok-video-example-pending"
+      ]
+    ]
+  },
+  {
+    "id": "grok-video-example-video",
+    "type": "debug",
+    "z": "grok-video-example-flow",
+    "name": "Finished video",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 1005,
+    "y": 120,
+    "wires": []
+  },
+  {
+    "id": "grok-video-example-pending",
+    "type": "debug",
+    "z": "grok-video-example-flow",
+    "name": "Pending task",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 1000,
+    "y": 170,
+    "wires": []
+  },
+  {
+    "id": "grok-video-example-catch",
+    "type": "catch",
+    "z": "grok-video-example-flow",
+    "name": "Grok Video errors",
+    "scope": [
+      "grok-video-example-submit",
+      "grok-video-example-task"
+    ],
+    "uncaught": false,
+    "x": 350,
+    "y": 320,
+    "wires": [
+      [
+        "grok-video-example-errors"
+      ]
+    ]
+  },
+  {
+    "id": "grok-video-example-errors",
+    "type": "debug",
+    "z": "grok-video-example-flow",
+    "name": "Error",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "error",
+    "targetType": "msg",
+    "x": 555,
+    "y": 320,
+    "wires": []
+  }
+]

@@ -1,4 +1,6 @@
-# MiniMax H3 for Node-RED
+# MiniMax
+
+<img src="https://cdn.acedata.cloud/2440b75bb8.png" alt="MiniMax" width="64" height="64">
 
 Generate MiniMax H3 video from text or media references and retrieve the original task in Node-RED.
 
@@ -18,4 +20,4 @@ MiniMax H3 accepts text, first or last frames, and image, video or audio referen
 
 ## Source
 
-The palette PNG is the published product artwork for [this service](https://cdn.acedata.cloud/2440b75bb8.png). The [repository](https://github.com/AceDataCloud/NodeREDAceMusic) contains credential-free examples and local Node-RED tests.
+The palette PNG is the published product artwork for [this service](https://cdn.acedata.cloud/2440b75bb8.png). The [repository](https://github.com/AceDataCloud/NodeREDPlugins) contains credential-free examples and local Node-RED tests.

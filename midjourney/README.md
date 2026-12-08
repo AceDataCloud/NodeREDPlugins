@@ -1,6 +1,6 @@
-# Midjourney for Node-RED
+# Midjourney
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/midjourney/nodes/icons/midjourney.png" alt="Midjourney" width="64" height="64">
+<img src="https://cdn.acedata.cloud/wto43b.png" alt="Midjourney" width="64" height="64">
 
 Generate, edit, describe or animate a Midjourney image, retrieve its seed, or check an existing task in a Node-RED flow. The nodes use one Midjourney account configuration.
 

@@ -1,0 +1,44 @@
+{
+  "name": "@acedatacloud/node-red-acemusic",
+  "version": "1.1.1",
+  "description": "Generate songs, retrieve ACE Music tasks, and route playable tracks in a Node-RED flow.",
+  "license": "MIT",
+  "author": "Ace Data Cloud",
+  "homepage": "https://github.com/AceDataCloud/NodeREDPlugins/tree/main/acemusic#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AceDataCloud/NodeREDPlugins.git",
+    "directory": "acemusic"
+  },
+  "bugs": {
+    "url": "https://github.com/AceDataCloud/NodeREDPlugins/issues"
+  },
+  "keywords": [
+    "node-red",
+    "acemusic",
+    "music",
+    "audio",
+    "acedatacloud"
+  ],
+  "files": [
+    "nodes",
+    "resources",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "node-red": {
+    "version": ">=4.0.0",
+    "nodes": {
+      "ace-music-generate": "nodes/ace-music-generate.js",
+      "ace-music-task": "nodes/ace-music-task.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  }
+}

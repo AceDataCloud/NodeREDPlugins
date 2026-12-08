@@ -1,6 +1,6 @@
-# Suno for Node-RED
+# Suno
 
-![Suno](https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/suno/nodes/icons/suno.png)
+<img src="https://cdn.acedata.cloud/l3ffw7.jpg" alt="Suno" width="64" height="64">
 
 Generate lyrics, optimize styles, extract vocal segments, submit Suno audio jobs, upload references, retrieve timing, export MP3, WAV, MIDI or MP4, and retrieve results with separate nodes. Install this package on its own or alongside the Ace media collection.
 

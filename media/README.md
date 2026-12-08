@@ -1,6 +1,6 @@
-# Ace Data Cloud media for Node-RED
+# Ace Media and Tools
 
-<img src="https://avatars.githubusercontent.com/u/156096448?s=192&amp;v=4" alt="" width="64" height="64">
+<img src="https://raw.githubusercontent.com/AceDataCloud/Nexior/6efc2886bb9d633d77977cd5410e8097f84f0dae/src/assets/images/logos/acedata-mark.png" alt="Ace Media and Tools" width="64" height="64">
 
 Generate music with Suno or ACE Music, images with Nano Banana, GPT Image, Seedream or FLUX, and video with Seedance, Kling, Veo or Hailuo. The **Ace image search** node finds reference images and their source pages. The **Ace media generate** node submits one job per input. The **Ace media task** node looks up an existing job and routes the available media.
 

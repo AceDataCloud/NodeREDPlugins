@@ -1,17 +1,17 @@
 {
   "name": "@acedatacloud/node-red-flux",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Generate images and videos with Flux and retrieve their original tasks in Node-RED.",
   "license": "MIT",
   "author": "Ace Data Cloud",
-  "homepage": "https://github.com/AceDataCloud/NodeREDAceMusic/tree/main/flux#readme",
+  "homepage": "https://github.com/AceDataCloud/NodeREDPlugins/tree/main/flux#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AceDataCloud/NodeREDAceMusic.git",
+    "url": "git+https://github.com/AceDataCloud/NodeREDPlugins.git",
     "directory": "flux"
   },
   "bugs": {
-    "url": "https://github.com/AceDataCloud/NodeREDAceMusic/issues"
+    "url": "https://github.com/AceDataCloud/NodeREDPlugins/issues"
   },
   "keywords": [
     "node-red",

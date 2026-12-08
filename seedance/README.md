@@ -1,6 +1,6 @@
-# Seedance for Node-RED
+# Seedance
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/seedance/nodes/icons/seedance.png" alt="Seedance" width="64" height="64">
+<img src="https://cdn.acedata.cloud/9q90dl.png" alt="Seedance" width="64" height="64">
 
 Generate, edit and retrieve Seedance videos in Node-RED.
 

@@ -1,6 +1,6 @@
 # Hailuo for Node-RED
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/hailuo/nodes/icons/hailuo.png" alt="Hailuo" width="64" height="64">
+<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDPlugins/main/hailuo/nodes/icons/hailuo.png" alt="Hailuo" width="64" height="64">
 
 Generate Hailuo videos from text or an initial image and retrieve the original task in a Node-RED flow. Both nodes use one Hailuo account configuration.
 

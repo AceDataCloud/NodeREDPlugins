@@ -1,0 +1,44 @@
+{
+  "name": "@acedatacloud/node-red-grok-video",
+  "version": "1.0.0",
+  "description": "Generate Grok videos and retrieve playable results for the original task in a Node-RED flow.",
+  "license": "MIT",
+  "author": "Ace Data Cloud",
+  "homepage": "https://github.com/AceDataCloud/NodeREDPlugins/tree/main/grok-video#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AceDataCloud/NodeREDPlugins.git",
+    "directory": "grok-video"
+  },
+  "bugs": {
+    "url": "https://github.com/AceDataCloud/NodeREDPlugins/issues"
+  },
+  "keywords": [
+    "node-red",
+    "grok",
+    "video",
+    "acedatacloud"
+  ],
+  "files": [
+    "nodes",
+    "lib",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "node-red": {
+    "version": ">=4.0.0",
+    "nodes": {
+      "acedatacloud-grok-video-account": "nodes/grok-video-account.js",
+      "acedatacloud-grok-video-generate": "nodes/grok-video-generate.js",
+      "acedatacloud-grok-video-task": "nodes/grok-video-task.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  }
+}

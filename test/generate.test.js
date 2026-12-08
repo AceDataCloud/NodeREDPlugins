@@ -4,8 +4,8 @@ const { after, afterEach, before, test } = require('node:test');
 const assert = require('node:assert/strict');
 const { once } = require('node:events');
 const helper = require('node-red-node-test-helper');
-const generate = require('../nodes/ace-music-generate');
-const task = require('../nodes/ace-music-task');
+const generate = require('../acemusic/nodes/ace-music-generate');
+const task = require('../acemusic/nodes/ace-music-task');
 
 helper.init(require.resolve('node-red'));
 before(() => helper.startServer());

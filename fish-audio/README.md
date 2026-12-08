@@ -1,4 +1,6 @@
-# Fish Audio for Node-RED
+# Fish Audio
+
+<img src="https://cdn.acedata.cloud/e40fccc727.png" alt="Fish Audio" width="64" height="64">
 
 Synthesize speech with Fish Audio and retrieve the original synthesis task in Node-RED.
 
@@ -19,4 +21,4 @@ A successful lookup has the HTTPS audio URL in `msg.payload.result.audio_url`. C
 
 ## Source
 
-The nodes can be installed alongside the other Ace Data Cloud packages. The [repository](https://github.com/AceDataCloud/NodeREDAceMusic) contains credential-free examples and local Node-RED tests.
+The nodes can be installed alongside the other Ace Data Cloud packages. The [repository](https://github.com/AceDataCloud/NodeREDPlugins) contains credential-free examples and local Node-RED tests.

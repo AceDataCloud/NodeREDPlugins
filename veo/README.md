@@ -1,6 +1,6 @@
-# Veo for Node-RED
+# Veo
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/veo/nodes/icons/veo.png" alt="Veo" width="64" height="64">
+<img src="https://cdn.acedata.cloud/8nxyy9.jpg" alt="Veo" width="64" height="64">
 
 Generate or upscale a Veo video and retrieve the original task in a Node-RED flow. Both nodes use one Veo account configuration.
 
