@@ -23,7 +23,7 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
-          package_dir="${GITHUB_REF_NAME%%-v*}"
+          package_dir="${GITHUB_REF_NAME%-v*}"
           cd "$package_dir"
           test "$package_dir-v$(node -p 'require("./package.json").version')" = "$GITHUB_REF_NAME"
           npm publish --access public
