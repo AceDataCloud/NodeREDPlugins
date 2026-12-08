@@ -1,6 +1,6 @@
 {
   "name": "@acedatacloud/node-red-midjourney",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Generate, edit, describe and animate Midjourney images, and retrieve seeds and tasks in Node-RED.",
   "license": "MIT",
   "author": "Ace Data Cloud",
