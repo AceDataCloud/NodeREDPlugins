@@ -4,14 +4,14 @@
   "description": "Create short links synchronously with Ace Data Cloud Short URL in Node-RED.",
   "license": "MIT",
   "author": "Ace Data Cloud",
-  "homepage": "https://github.com/AceDataCloud/NodeREDAceMusic/tree/main/short-url#readme",
+  "homepage": "https://github.com/AceDataCloud/NodeREDPlugins/tree/main/short-url#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AceDataCloud/NodeREDAceMusic.git",
+    "url": "git+https://github.com/AceDataCloud/NodeREDPlugins.git",
     "directory": "short-url"
   },
   "bugs": {
-    "url": "https://github.com/AceDataCloud/NodeREDAceMusic/issues"
+    "url": "https://github.com/AceDataCloud/NodeREDPlugins/issues"
   },
   "keywords": [
     "node-red",

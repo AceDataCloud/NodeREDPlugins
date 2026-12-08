@@ -1,4 +1,6 @@
-# Flux for Node-RED
+# Flux
+
+<img src="https://cdn.acedata.cloud/ogm2oa.png" alt="Flux" width="64" height="64">
 
 Generate images and videos with Flux and retrieve their original tasks in Node-RED.
 
@@ -19,4 +21,4 @@ A successful lookup has the image or video URLs under `msg.payload.result.images
 
 ## Source
 
-The nodes can be installed alongside the other Ace Data Cloud packages. The [repository](https://github.com/AceDataCloud/NodeREDAceMusic) contains credential-free examples and local Node-RED tests.
+The nodes can be installed alongside the other Ace Data Cloud packages. The [repository](https://github.com/AceDataCloud/NodeREDPlugins) contains credential-free examples and local Node-RED tests.

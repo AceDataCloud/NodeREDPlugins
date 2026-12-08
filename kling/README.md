@@ -1,6 +1,6 @@
-# Kling for Node-RED
+# Kling
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/kling/nodes/icons/kling.png" alt="Kling" width="64" height="64">
+<img src="https://cdn.acedata.cloud/qpbbbb.jpg" alt="Kling" width="64" height="64">
 
 Generate or extend Kling videos and retrieve the original task in a Node-RED flow. Both nodes use one Kling account configuration.
 

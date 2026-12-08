@@ -1,6 +1,6 @@
-# Nano Banana for Node-RED
+# Nano Banana
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/nano-banana/nodes/icons/nano-banana.png" alt="Nano Banana" width="64" height="64">
+<img src="https://cdn.acedata.cloud/859plc.jpg" alt="Nano Banana" width="64" height="64">
 
 Generate, edit and retrieve Nano Banana images in Node-RED.
 

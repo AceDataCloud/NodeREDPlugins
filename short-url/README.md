@@ -16,4 +16,4 @@ Set `msg.payload` to the original HTTP or HTTPS URL string or supply `{ "content
 
 ## Source
 
-The palette PNG is rasterized from the product SVG for [this service](https://cdn.acedata.cloud/4f9642f3b6.svg). The [repository](https://github.com/AceDataCloud/NodeREDAceMusic) contains credential-free examples and local Node-RED tests.
+The palette PNG is rasterized from the product SVG for [this service](https://cdn.acedata.cloud/4f9642f3b6.svg). The [repository](https://github.com/AceDataCloud/NodeREDPlugins) contains credential-free examples and local Node-RED tests.

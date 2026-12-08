@@ -1,17 +1,17 @@
 {
   "name": "@acedatacloud/node-red-wan",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Generate Wan videos from prompts and reference media, and retrieve results in Node-RED.",
   "license": "MIT",
   "author": "Ace Data Cloud",
-  "homepage": "https://github.com/AceDataCloud/NodeREDAceMusic/tree/main/wan#readme",
+  "homepage": "https://github.com/AceDataCloud/NodeREDPlugins/tree/main/wan#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AceDataCloud/NodeREDAceMusic.git",
+    "url": "git+https://github.com/AceDataCloud/NodeREDPlugins.git",
     "directory": "wan"
   },
   "bugs": {
-    "url": "https://github.com/AceDataCloud/NodeREDAceMusic/issues"
+    "url": "https://github.com/AceDataCloud/NodeREDPlugins/issues"
   },
   "keywords": [
     "node-red",

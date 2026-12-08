@@ -1,6 +1,6 @@
-# Seedream for Node-RED
+# Seedream
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/seedream/nodes/icons/seedream.png" alt="Seedream" width="64" height="64">
+<img src="https://cdn.acedata.cloud/9egrbn.png" alt="Seedream" width="64" height="64">
 
 Generate, edit and retrieve Seedream images or layers in Node-RED.
 

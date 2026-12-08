@@ -18,4 +18,4 @@ Luma accepts text-to-video, optional first or last images, and extension by the 
 
 ## Source
 
-The palette PNG is the published product artwork for [this service](https://cdn.acedata.cloud/ahjfwi.png). The [repository](https://github.com/AceDataCloud/NodeREDAceMusic) contains credential-free examples and local Node-RED tests.
+The palette PNG is the published product artwork for [this service](https://cdn.acedata.cloud/ahjfwi.png). The [repository](https://github.com/AceDataCloud/NodeREDPlugins) contains credential-free examples and local Node-RED tests.

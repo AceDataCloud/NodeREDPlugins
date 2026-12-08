@@ -1,6 +1,6 @@
-# Google Search for Node-RED
+# Google Search
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/serp/nodes/icons/serp.png" alt="Google Search" width="64" height="64">
+<img src="https://cdn.acedata.cloud/27e11e555d.png" alt="Google Search" width="64" height="64">
 
 Search Google from a Node-RED flow for web pages, images, news, maps, places, and videos.
 

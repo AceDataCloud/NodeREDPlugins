@@ -1,6 +1,6 @@
-# GPT Image for Node-RED
+# GPT Image
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/gpt-image/nodes/icons/gpt-image.png" alt="GPT Image" width="64" height="64">
+<img src="https://cdn.acedata.cloud/7dljuv.png" alt="GPT Image" width="64" height="64">
 
 Generate, edit and retrieve GPT Image artwork in Node-RED.
 

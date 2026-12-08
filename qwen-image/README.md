@@ -1,4 +1,6 @@
-# Qwen Image for Node-RED
+# Qwen Image
+
+<img src="https://raw.githubusercontent.com/AceDataCloud/QwenImageDify/17122668ded260cd2ad193bc8841277d8e1554f2/_assets/icon.png" alt="Qwen Image" width="64" height="64">
 
 Generate or edit Qwen Image images and retrieve their original tasks in Node-RED.
 
@@ -19,4 +21,4 @@ A successful lookup has image URLs in `msg.payload.result.images`. Connect the c
 
 ## Source
 
-The nodes can be installed alongside the other Ace Data Cloud packages. The [repository](https://github.com/AceDataCloud/NodeREDAceMusic) contains credential-free examples and local Node-RED tests.
+The nodes can be installed alongside the other Ace Data Cloud packages. The [repository](https://github.com/AceDataCloud/NodeREDPlugins) contains credential-free examples and local Node-RED tests.

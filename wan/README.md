@@ -1,6 +1,6 @@
-# Wan for Node-RED
+# Wan
 
-<img src="https://raw.githubusercontent.com/AceDataCloud/NodeREDAceMusic/main/wan/nodes/icons/wan.png" alt="Wan" width="64" height="64">
+<img src="https://cdn.acedata.cloud/a033884259.png" alt="Wan" width="64" height="64">
 
 Generate Wan videos from prompts or reference media and retrieve them in a Node-RED flow. Both nodes use one Wan account configuration.
 
