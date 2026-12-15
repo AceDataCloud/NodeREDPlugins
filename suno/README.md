@@ -4,6 +4,8 @@
 
 Generate lyrics, optimize styles, extract vocal segments, submit Suno audio jobs, upload references, retrieve timing, export MP3, WAV, MIDI or MP4, and retrieve results with separate nodes. Install this package on its own or alongside the Ace media collection.
 
+To generate a song with V6.1, set `model` to `chirp-v6.1`. Choose `chirp-v6.1-wild` for more variation in style and instrumentation.
+
 ## Install
 
 Use Node.js 22+ and Node-RED 4+. In **Manage palette → Install**, search for `@acedatacloud/node-red-suno`. You can also install it in your Node-RED user directory and restart the editor.
